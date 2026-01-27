@@ -3,6 +3,10 @@ function add(a,b){
 }
 
 function subtract(a,b){
+    if (a < b){
+        throw new Error("a should be greater than b");
+    }
+    
     return a - b;
 }
 
