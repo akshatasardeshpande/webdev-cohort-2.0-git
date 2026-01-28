@@ -27,3 +27,4 @@ subtract(10,5)
 
 multiply(4,5)
 multiply(7,6)
+multiply(3,8)
