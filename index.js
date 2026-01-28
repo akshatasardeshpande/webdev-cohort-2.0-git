@@ -4,7 +4,16 @@ function add(a,b){
 
 function subtract(a,b){
     return a - b;
+
+
+    if (a < b){
+        throw new Error("a should be greater than b");
+    }
+    
+    return a - b;
 }
+
+subtract(10,5)
 
 add(2,5)
 add(10,23)
