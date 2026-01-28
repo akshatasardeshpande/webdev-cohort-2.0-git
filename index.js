@@ -26,3 +26,4 @@ add(40,42)
 subtract(10,5)
 
 multiply(4,5)
+multiply(7,6)
